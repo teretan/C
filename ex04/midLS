@@ -1,0 +1,4 @@
+ls -mpt
+# -m     List entries separated by commas
+# -p     Append / indicator to directories
+# -t     Sort by modification time (the 'mtime' in the inode), newest first
