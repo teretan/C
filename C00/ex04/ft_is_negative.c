@@ -6,12 +6,12 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:45:39 by terence           #+#    #+#             */
-/*   Updated: 2026/11/13 18:45:49 by terence          ###   ########.fr       */
+/*   Updated: 2026/11/18 22:45:51 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
-//#include <stdio.h>//
+#include <stdio.h>
 
 void	ft_is_negative(int n)
 {
@@ -21,10 +21,10 @@ void	ft_is_negative(int n)
 		write(1, "N", 1);
 }
 
-/*int main()
+int main()
 {
 	int n = -5;
 	ft_is_negative(n);
 	printf("\n");
 	return (0);
-}*/
+}

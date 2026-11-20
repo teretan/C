@@ -6,12 +6,12 @@
 /*   By: yourlogin <yourlogin@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 20:18:59 by yourlogin         #+#    #+#             */
-/*   Updated: 2026/11/13 20:32:36 by yourlogin        ###   ########.fr       */
+/*   Updated: 2026/11/18 23:39:03 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
-/*#include <stdio.h>*/
+#include <stdio.h>
 
 void	ft_putchar(char c)
 {
@@ -42,9 +42,9 @@ void	ft_print_comb2(void)
 	}
 }
 
-/*int	main()
+int	main()
 {
 	ft_print_comb2();
 	printf("\n");
 	return (0);
-}*/
+}

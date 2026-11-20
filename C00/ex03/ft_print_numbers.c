@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:27:39 by terence           #+#    #+#             */
-/*   Updated: 2026/11/13 18:29:51 by terence          ###   ########.fr       */
+/*   Updated: 2026/11/18 22:40:23 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,19 +15,19 @@
 
 void	ft_print_numbers(void)
 {
-	char	a;
+	char	number;
 
-	a = '0';
-	while (a <= '9')
+	number = '0';
+	while (number <= '9')
 	{
-		write(1, &a, 1);
-		a++;
+		write(1, &number, 1);
+		number++;
 	}
 }
 
-/*int main()
+int main()
 {
 	ft_print_numbers();
 	printf("\n");
 	return (0);
-}*/
+}

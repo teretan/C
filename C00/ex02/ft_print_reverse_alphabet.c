@@ -6,12 +6,12 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:17:28 by terence           #+#    #+#             */
-/*   Updated: 2026/11/13 18:19:04 by terence          ###   ########.fr       */
+/*   Updated: 2026/11/18 22:30:55 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
-/*#include <stdio.h>*/
+#include <stdio.h>
 
 void	ft_print_reverse_alphabet(void)
 {
@@ -25,9 +25,9 @@ void	ft_print_reverse_alphabet(void)
 	}
 }
 
-/*int main()
+int main()
 {
 	ft_print_reverse_alphabet();
 	printf("\n");
 	return (0);
-}*/
+}

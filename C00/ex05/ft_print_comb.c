@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 19:09:47 by terence           #+#    #+#             */
-/*   Updated: 2026/11/13 19:17:36 by yourlogin        ###   ########.fr       */
+/*   Updated: 2026/11/18 23:37:04 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,9 +41,9 @@ void	ft_print_comb(void)
 	}
 }
 
-/*int	main()
+int	main()
 {
 	ft_print_comb();
 	printf("\n");
 	return (0);
-}*/
+}
