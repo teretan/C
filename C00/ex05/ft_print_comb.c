@@ -6,12 +6,12 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 19:09:47 by terence           #+#    #+#             */
-/*   Updated: 2026/11/18 23:37:04 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/01 22:13:57 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
-/*#include <stdio.h>*/
+#include <stdio.h>
 
 void	ft_print_comb(void)
 {

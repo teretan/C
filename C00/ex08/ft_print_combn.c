@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:35:30 by terence           #+#    #+#             */
-/*   Updated: 2026/11/20 17:50:41 by terence          ###   ########.fr       */
+/*   Updated: 2026/11/22 23:48:48 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,5 +59,5 @@ void	ft_print_combn(int n)
 
 int	main(void)
 {
-	ft_print_combn(2);
+	ft_print_combn(9);
 }
