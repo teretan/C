@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:16:16 by terence           #+#    #+#             */
-/*   Updated: 2026/12/25 20:43:35 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 21:37:30 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,10 @@ void	ft_putchar(char c)
 
 int	main(void)
 {
-	ft_putchar('a');
+	char	c;
+
+	c = 'a';
+	ft_putchar(c);
 	write(1, "\n", 1);
 	return (0);
 }

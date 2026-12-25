@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 00:19:39 by terence           #+#    #+#             */
-/*   Updated: 2026/12/14 00:35:34 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 21:09:49 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,8 +32,8 @@ int	main(void)
 
 	a = 42;
 	b = 2026;
-	printf("Before %d, %d\n", a, b);
+	printf("Before: %d, %d\n", a, b);
 	ft_swap(&a, &b);
-	printf("After %d, %d\n", a, b);
+	printf("After: %d, %d\n", a, b);
 	return (0);
 }

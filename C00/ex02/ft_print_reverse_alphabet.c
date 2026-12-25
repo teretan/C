@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:17:28 by terence           #+#    #+#             */
-/*   Updated: 2026/11/18 22:30:55 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 20:51:48 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ void	ft_print_reverse_alphabet(void)
 	}
 }
 
-int main()
+int	main(void)
 {
 	ft_print_reverse_alphabet();
 	printf("\n");

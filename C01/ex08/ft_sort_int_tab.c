@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:50:09 by terence           #+#    #+#             */
-/*   Updated: 2026/12/18 19:53:39 by yourlogin        ###   ########.fr       */
+/*   Updated: 2026/12/25 21:26:21 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ void	ft_sort_int_tab(int *tab, int size)
 
 int	main(void)
 {
-	int	tab[] = {4, 2, 9, 8, 7, 6, 8, 2, 1, 3};
+	int	tab[] = {2, 9, 8, 7, 6,	8, 2, 1, 3};
 	int	i;
 
 	ft_sort_int_tab(tab, 10);

@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:27:39 by terence           #+#    #+#             */
-/*   Updated: 2026/11/18 22:40:23 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 20:53:09 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ void	ft_print_numbers(void)
 	}
 }
 
-int main()
+int	main(void)
 {
 	ft_print_numbers();
 	printf("\n");

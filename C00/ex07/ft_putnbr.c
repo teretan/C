@@ -6,7 +6,7 @@
 /*   By: yourlogin <yourlogin@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 19:26:25 by yourlogin         #+#    #+#             */
-/*   Updated: 2026/11/20 16:11:51 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 20:58:39 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,29 +19,24 @@ void	ft_putchar(char c)
 
 void	ft_putnbr(int nb)
 {
-	long int	n;
+	int	n;
 
 	n = nb;
-
 	if (n < 0)
 	{
 		ft_putchar('-');
 		n *= -1;
 	}
-
 	if (n >= 0 && n <= 9)
 		ft_putchar(n + '0');
-
 	if (n > 9)
 	{
 		ft_putnbr(n / 10);
-
 		ft_putnbr(n % 10);
 	}
-
 }
 
-int	main()
+int	main(void)
 {
 	write(1, "Print a positive number: ", 26);
 	ft_putnbr(42);

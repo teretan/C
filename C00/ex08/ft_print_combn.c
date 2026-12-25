@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:35:30 by terence           #+#    #+#             */
-/*   Updated: 2026/11/22 23:48:48 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 21:01:20 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,6 @@ void	ft_print_combn_recursive(int n, int start, int current, int output[])
 			ft_putchar(output[i] + '0');
 			i++;
 		}
-
 		if (output[0] != 10 - n)
 		{
 			ft_putchar(',');
@@ -54,10 +53,12 @@ void	ft_print_combn(int n)
 	if (n > 0 && n < 10)
 		ft_print_combn_recursive(n, 0, 0, output);
 	else
-		return;
+		return ;
 }
 
 int	main(void)
 {
 	ft_print_combn(9);
+	write(1, "\n", 1);
+	return (0);
 }

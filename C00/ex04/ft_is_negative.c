@@ -6,7 +6,7 @@
 /*   By: terence <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:45:39 by terence           #+#    #+#             */
-/*   Updated: 2026/11/18 22:45:51 by terence          ###   ########.fr       */
+/*   Updated: 2026/12/25 20:54:58 by terence          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,11 @@ void	ft_is_negative(int n)
 		write(1, "N", 1);
 }
 
-int main()
+int	main(void)
 {
-	int n = -5;
+	int	n;
+
+	n = -5;
 	ft_is_negative(n);
 	printf("\n");
 	return (0);
